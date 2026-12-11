@@ -87,8 +87,7 @@
 
     /* ══ HEADER ══ */
     header {
-      position: sticky;
-      top: 0;
+      position: relative;
       z-index: 50;
       display: flex;
       align-items: center;
@@ -96,10 +95,8 @@
       gap: 1rem;
       min-height: 62px;
       padding: calc(0.5rem + env(safe-area-inset-top, 0px)) max(1.5rem, env(safe-area-inset-right, 0px)) 0.5rem max(1.5rem, env(safe-area-inset-left, 0px));
-      background: rgba(6, 15, 43, 0.82);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
+      background: transparent;
+      border-bottom: none;
     }
 
     .brand {
@@ -307,7 +304,7 @@
     </a>
     <nav class="header-links">
       <!-- Cambia estos enlaces por los tuyos -->
-      <a class="btn-link discord" href="https://discord.com/" target="_blank" rel="noopener">Discord</a>
+      <a class="btn-link discord" href="https://discord.gg/vHx24Y37sZ" target="_blank" rel="noopener">Discord</a>
       <a class="btn-link live" href="https://kick.com/soyxsonic" target="_blank" rel="noopener"><span class="dot"></span>Directo en Kick</a>
     </nav>
   </header>
@@ -348,7 +345,7 @@
       {
         titulo: 'Casino',
         desc: 'UNO y Blackjack 21 multijugador en tiempo real. Crea una sala y pásale el código a tus amigos.',
-        url: 'juegos/casino/casino.html',
+        url: 'juegos/casino.html',
         emoji: '🃏',
         cat: 'Cartas',
         tags: ['Multijugador', '2-6 jugadores', 'UNO', '21'],
